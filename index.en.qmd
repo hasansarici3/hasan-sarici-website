@@ -220,7 +220,7 @@ Browse publications, projects, and research areas across the website.
 :::
 
 ::: {.cta-actions}
-[Projects](projects.qmd){.home-button .home-button-light}
+[Research](research.qmd){.home-button .home-button-light}
 [Contact](contact.qmd){.home-button .home-button-outline-light}
 :::
 

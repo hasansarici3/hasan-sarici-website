@@ -29,6 +29,7 @@ format:
     include-in-header:
       - language-switcher.html
       - person-metadata.html
+      - visitor-counter.html
     toc: false
     canonical-url: true
 

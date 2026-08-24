@@ -1,0 +1,81 @@
+
+<script
+  data-goatcounter="https://hasansarici.goatcounter.com/count"
+  async
+  src="https://gc.zgo.at/count.js">
+</script>
+
+<script>
+(function () {
+
+  function isEnglishPage() {
+    return /(^|\/)en(\/|$)/.test(window.location.pathname);
+  }
+
+  function formatCount(value, english) {
+    var number = Number(value);
+
+    if (!Number.isFinite(number)) {
+      return value;
+    }
+
+    return new Intl.NumberFormat(
+      english ? "en-US" : "tr-TR"
+    ).format(number);
+  }
+
+  function addVisitorCounter() {
+
+    var footer = document.querySelector(".nav-footer-left");
+
+    if (!footer) return;
+    if (document.getElementById("site-visitor-counter")) return;
+
+    var english = isEnglishPage();
+
+    var counter = document.createElement("span");
+    counter.id = "site-visitor-counter";
+    counter.className = "site-visitor-counter";
+
+    var label = document.createElement("span");
+    label.className = "site-visitor-counter-label";
+    label.textContent = english
+      ? "Total visits"
+      : "Toplam ziyaret";
+
+    var value = document.createElement("span");
+    value.id = "site-visitor-count-value";
+    value.className = "site-visitor-counter-value";
+    value.textContent = "0";
+
+    counter.appendChild(label);
+    counter.appendChild(value);
+    footer.appendChild(counter);
+
+    fetch(
+      "https://hasansarici.goatcounter.com/counter/TOTAL.json",
+      { cache: "no-store" }
+    )
+      .then(function (response) {
+        if (!response.ok) {
+          throw new Error("Visitor counter request failed");
+        }
+        return response.json();
+      })
+      .then(function (data) {
+        value.textContent = formatCount(data.count, english);
+      })
+      .catch(function () {
+        value.textContent = "0";
+      });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", addVisitorCounter);
+  } else {
+    addVisitorCounter();
+  }
+
+})();
+</script>
+

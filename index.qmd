@@ -220,7 +220,7 @@ Yayınlar, projeler ve araştırma alanlarına site üzerinden erişebilirsiniz.
 :::
 
 ::: {.cta-actions}
-[Projeler](projects.qmd){.home-button .home-button-light}
+[Araştırmalar](research.qmd){.home-button .home-button-light}
 [İletişim](contact.qmd){.home-button .home-button-outline-light}
 :::
 
