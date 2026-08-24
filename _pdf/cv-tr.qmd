@@ -87,15 +87,6 @@ pdf_teaching(cv$teaching, "tr")
 pdf_publications(cv$publications, "peer_reviewed", "tr")
 ```
 
-## Yayın Sürecindeki Çalışmalar
-
-```{r}
-#| results: asis
-pdf_publications(cv$publications, "under_review", "tr")
-```
-
-
-
 ## Kitaplar ve Kitap Bölümleri
 
 ```{r}
