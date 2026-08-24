@@ -145,21 +145,6 @@ render_cv_publications(cv$publications, "peer_reviewed", "en")
 :::
 :::
 
-::: {.cv-section}
-::: {.cv-shell}
-
-::: {.section-kicker}
-MANUSCRIPTS IN THE PUBLICATION PIPELINE
-:::
-
-```{r}
-#| results: asis
-render_cv_publications(cv$publications, "under_review", "en")
-```
-
-:::
-:::
-
 ::: {.cv-section .cv-soft}
 ::: {.cv-shell}
 

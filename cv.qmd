@@ -145,21 +145,6 @@ render_cv_publications(cv$publications, "peer_reviewed", "tr")
 :::
 :::
 
-::: {.cv-section}
-::: {.cv-shell}
-
-::: {.section-kicker}
-YAYIN SÜRECİNDEKİ ÇALIŞMALAR
-:::
-
-```{r}
-#| results: asis
-render_cv_publications(cv$publications, "under_review", "tr")
-```
-
-:::
-:::
-
 ::: {.cv-section .cv-soft}
 ::: {.cv-shell}
 
