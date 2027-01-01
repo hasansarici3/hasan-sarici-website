@@ -93,7 +93,7 @@ PSİKOLOJİ · ARAŞTIRMA · UYGULAMA
 :::
 
 ::: {.hero-portrait-wrap}
-<img src="assets/images/hasan-home-portrait.svg" class="hero-portrait" alt="Dr. Hasan Sarıcı portresi">
+<img src="assets/images/hasan-home-portrait.jpg" class="hero-portrait" alt="Dr. Hasan Sarıcı portresi">
 :::
 
 :::
